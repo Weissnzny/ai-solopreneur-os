@@ -3,6 +3,8 @@
 **Build your AI life without losing your soul.**
 建立你的 AI 事业，守住你的灵魂。
 
+Made by [Weiss Ang](https://github.com/Weissnzny), founder of the free [One-Person Company community](https://solopreneur-os.pages.dev/). One person, plus an AI department, is a company.
+
 A weekly operating system for a one-person business in the age of AI — run inside
 [Claude Code](https://claude.com/claude-code). Not a course, not a pile of tools. A rhythm, and a
 **W_Counsel (军师)** — a war-counsel — wired into your workspace, turning scattered effort into one
